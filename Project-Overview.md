@@ -1,5 +1,5 @@
 # Overview
-### Object Detection System Using Raspberry PI 5, Tensorflow Lite, MQTT and Vue.Js 
+### Object Detection System Using Raspberry PI 5, Tensorflow Lite.
 The system integrates hardware and software components, utilizing Raspberry Pi 5 for processing, TensorFlow Lite for AI and machine learning tasks, MQTT for communication, and Vue.js for the front-end interface. 
 
 
