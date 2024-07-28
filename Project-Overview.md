@@ -29,9 +29,9 @@ To implement an object detection feature, I will use Tensorflow Lite.
 [https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
 
 ### Source Code Organization
-Yocto Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-jaeseolee0307](https://github.com/cu-ecen-aeld/final-project-jaeseolee0307)
+Yocto Repository will be hosted at [https://github.com/jaeseolee0307/object-detect-system](https://github.com/jaeseolee0307/object-detect-system)
 
-Application code will be hosted in in a repository at [https://github.com/cu-ecen-aeld/final-project-jaeseolee0307](https://github.com/cu-ecen-aeld/final-project-jaeseolee0307)
+Application code will be hosted in in a repository at [https://github.com/jaeseolee0307/object-detect-system](https://github.com/jaeseolee0307/object-detect-system)
 
 ### Schedule Page
 [https://github.com/cu-ecen-aeld/final-project-jaeseolee0307/wiki/Schedule](https://github.com/cu-ecen-aeld/final-project-jaeseolee0307/wiki/Schedule)
