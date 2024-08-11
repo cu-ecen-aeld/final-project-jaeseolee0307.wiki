@@ -1,3 +1,5 @@
+[project](https://github.com/users/jaeseolee0307/projects/1/views/1)
+
 ### Sprint1: ~08.07.2024
 - Setup Yocto repository
 ### Sprint2: ~08.11.2024
