@@ -2,7 +2,7 @@
 
 ### Sprint1: ~08.07.2024
 - Setup Yocto repository
-### Sprint2: ~08.11.2024
+### Sprint2: ~08.18.2024
 - Add packages to image
 ### Sprint3: ~08.20.2024
 - implement of object detection feature
