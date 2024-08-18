@@ -1,6 +1,6 @@
 # Overview
 ### Object Detection System Using Raspberry PI 5, Tensorflow Lite.
-The system integrates hardware and software components, utilizing Raspberry Pi 5 for processing, TensorFlow Lite for AI and machine learning tasks, MQTT for communication, and Vue.js for the front-end interface. 
+The system integrates hardware and software components, utilizing Raspberry Pi 5 for processing, TensorFlow Lite for AI.
 
 
 ### Target Build System
@@ -14,9 +14,6 @@ I will the board by myself.
 ### Open Source Projects Used
 
 1. [https://www.tensorflow.org/lite](https://www.tensorflow.org/lite)
-2. [https://mosquitto.org/](https://mosquitto.org/)
-2. [https://github.com/tiangolo/fastapi](https://github.com/tiangolo/fastapi)
-3. [https://vuejs.org/](https://vuejs.org/)
 
 ### Previously Discussed Content
 N/A
